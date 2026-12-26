@@ -11,7 +11,8 @@
     "emitDecoratorMetadata": true,
     "outDir": "build",
     "sourceMap": true,
-    "rootDir": "./src"
+    "rootDir": "./src",
+    "skipLibCheck": true
   },
   "include": [
     "src/**/*"
